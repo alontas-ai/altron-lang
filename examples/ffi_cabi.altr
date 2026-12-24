@@ -1,0 +1,18 @@
+#@emit_cabi
+#@emit_bindings
+priv fn hidden_internal_helper(x) {
+    return x * 7;
+}
+pub fn altr_sum3(a, b, c) {
+    return a + b + c;
+}
+pub fn altr_fact(n) {
+    let acc = 1;
+    for (let i = 2; i <= n; i += 1) {
+        acc = acc * i;
+    }
+    return acc;
+}
+pub fn altr_mix_secret(x) {
+    return hidden_internal_helper(x) + 1;
+}

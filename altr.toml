@@ -1,0 +1,5 @@
+[package]
+name = "altron-industry-sdk"
+version = "35.2.0"
+edition = "2026"
+license = "Proprietary — All Rights Reserved"

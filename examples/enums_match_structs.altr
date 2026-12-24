@@ -1,0 +1,48 @@
+#@harden
+#@strict
+
+enum OpCode {
+    Add = 1,
+    Sub = 2,
+    Mul = 3
+}
+
+struct Point {
+    px,
+    py
+}
+
+fn point_norm2(self_p) {
+    return self_p.px * self_p.px + self_p.py * self_p.py;
+}
+
+fn point_scale(self_p, k) {
+    return (self_p.px + self_p.py) * k;
+}
+
+fn eval_op(op, a, b) {
+    let res = 0;
+    match op {
+        OpCode::Add => { res = a + b; },
+        OpCode::Sub => { res = a - b; },
+        OpCode::Mul => { res = a * b; },
+        _ => { res = 0 - 1; }
+    }
+    return res;
+}
+
+fn main() {
+    let p = alloc(16);
+    mem_set64(p, 0, 3);
+    mem_set64(p, 1, 4);
+    let n2 = p.point_norm2();
+    let sc = p.point_scale(10);
+    let m1 = eval_op(OpCode::Add, 10, 5);
+    let m2 = eval_op(OpCode::Mul, 6, 7);
+    let m3 = eval_op(999, 1, 2);
+    if (n2 == 25 && sc == 70 && m1 == 15 && m2 == 42 && m3 == -1) {
+        print_str("UPGRADE14_MATCH_METHODS=PASS (MATCH_ENUM_WILD + OBJ_METHOD_CALLS)\n");
+    } else {
+        print_str("UPGRADE14_MATCH_METHODS=FAIL\n");
+    }
+}

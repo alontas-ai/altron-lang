@@ -1,0 +1,20 @@
+fn mix_rounds(n) {
+    let a = 1234567;
+    let b = 8901234;
+    let c = 5555555;
+    let i = 0;
+    while (i < n) {
+        a = (a ^ b) + c;
+        b = (b | a) ^ c;
+        c = (c & b) + a;
+        i = i + 1;
+    }
+    return a ^ b ^ c;
+}
+fn main() {
+    let t0 = rdtsc_now();
+    let r = mix_rounds(3000000);
+    let t1 = rdtsc_now();
+    print_str("MIX="); print_int(r & 65535);
+    print_str(" CYCLES="); print_int(t1 - t0); print_str("\n");
+}
