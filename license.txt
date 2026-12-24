@@ -1,0 +1,23 @@
+ALONTAS AI / ALTRON-LANG PROPRIETARY EVALUATION LICENSE
+
+Copyright (c) 2026 Alok Bhardwaj / Alontas AI (@alontas_ai). All Rights Reserved.
+
+1. Evaluation & Verification Grant
+Permission is hereby granted, free of charge, to download, execute, inspect,
+and run the included binaries, scripts, and demonstration files strictly for
+personal evaluation, benchmarking, security auditing, and verification.
+
+2. Restrictions
+Unless expressly authorized in writing by Alontas AI (@alontas_ai), you may NOT:
+  (a) redistribute, resell, sublicense, or host these binaries or source files
+      as part of a commercial product or service;
+  (b) create derivative compilers, competing toolchains, or rebranded versions
+      based on ALTRON-LANG or Alontas AI runtime artifacts;
+  (c) remove or alter copyright notices, attribution, or integrity checks.
+
+3. Disclaimer
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+Contact: Alontas AI (@alontas_ai)
