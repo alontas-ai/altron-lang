@@ -6,7 +6,7 @@ No GCC, LLVM, C/C++ toolchain, Python, or WSL is required.
 
 ## 1. Download & Verify the Release
 
-1. Download **`ALTRON_LANG_v35.2_Release.zip`** from the [v35.2.0 Release page](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Falontas-ai%2Faltron-lang%2Freleases).
+1. Download **`ALTRON_LANG_v35.2_Release.zip`** from the [v35.2.0 Release page](https://github.com/alontas-ai/altron-lang/releases).
 2. Open **PowerShell** in your download folder and verify the SHA-256 checksum:
 
 ```powershell
