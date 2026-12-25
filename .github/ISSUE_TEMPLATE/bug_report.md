@@ -3,6 +3,8 @@ name: Bug report
 about: Report a reproducible bug in ALTRON-LANG v35.2 or Alontas Runtime
 title: "[BUG] "
 labels: bug
+assignees: ''
+
 ---
 
 ## Environment
